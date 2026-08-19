@@ -5,29 +5,32 @@
     <title>Executive Profile & Strategic Training Portfolio | Hollman Álvarez</title>
     <style>
         :root { --bg: #0a0a0a; --gold: #c5a059; --text: #e2e8f0; --accent: #38bdf8; }
-        body { background: var(--bg); color: var(--text); font-family: 'Helvetica Neue', sans-serif; padding: 3rem; 
-
-line-height: 1.6; }
+        body { background: var(--bg); color: var(--text); font-family: 'Helvetica Neue', sans-serif; padding: 3rem; line-height: 1.6; }
         .container { max-width: 1000px; margin: auto; }
+        
+        /* Header Section */
         .profile-header { border-bottom: 2px solid var(--gold); padding-bottom: 2rem; margin-bottom: 3rem; }
         .profile-header h1 { color: var(--gold); font-size: 2.5rem; margin-bottom: 0.5rem; }
         .profile-header h2 { color: var(--accent); font-size: 1.2rem; margin-bottom: 1rem; }
+        
+        /* Stats Grid */
         .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 2rem 0; }
-        .stat-card { background: #171717; padding: 1rem; border-radius: 8px; text-align: center; border: 1px solid 
-
-#333; }
+        .stat-card { background: #171717; padding: 1rem; border-radius: 8px; text-align: center; border: 1px solid #333; }
         .stat-card span { display: block; font-size: 1.2rem; color: var(--gold); font-weight: bold; }
-        .selector { margin-bottom: 2rem; }
-        button { background: transparent; color: white; border: 1px solid var(--gold); padding: 0.8rem 1.5rem; 
-
-cursor: pointer; margin-right: 1rem; transition: 0.3s; border-radius: 4px; }
-        button.active { background: var(--gold); color: black; font-weight: bold; }
+        
+        /* Selector Buttons */
+        .selector { display: flex; gap: 1.5rem; margin-bottom: 2rem; justify-content: center; }
+        .selector button { flex: 1; max-width: 450px; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1.5rem; line-height: 1.4; border: 1px solid var(--gold); background: transparent; color: var(--text); cursor: pointer; transition: 0.3s; }
+        .selector button:hover { background: rgba(197, 160, 89, 0.1); }
+        .selector button.active { background: var(--gold); color: #000; font-weight: bold; }
+        .btn-title { font-size: 1.1rem; margin-bottom: 0.5rem; display: block; }
+        .btn-subtitle { font-size: 0.85rem; opacity: 0.8; display: block; }
+        
+        /* Content Area */
         .content { display: none; padding-top: 1rem; }
         .content.active { display: block; }
         .grid-tech { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-        .card { background: #111; padding: 2rem; border-radius: 12px; border: 1px solid #222; margin-bottom: 
-
-1.5rem; }
+        .card { background: #111; padding: 2rem; border-radius: 12px; border: 1px solid #222; margin-bottom: 1.5rem; }
         h3 { color: var(--accent); margin-bottom: 1rem; }
         ul { padding-left: 1.2rem; }
         li { margin-bottom: 0.5rem; font-size: 0.95rem; }
@@ -39,15 +42,7 @@ cursor: pointer; margin-right: 1rem; transition: 0.3s; border-radius: 4px; }
     <section class="profile-header">
         <h1>Hollman Álvarez Salamanca</h1>
         <h2>CEO & Strategic Asset Manager | Full-Stack Architect & Representante para Colombia</h2>
-        <p>Ex-Ejecutivo de Medios Internacionales (FOX / NatGeo). Contador Público (Politécnico Grancolombiano). 
-
-Certificaciones de élite: Harvard (Desarrollo Arquitectura de Productos digitales - escalamiento de marcas 
-
-digiatales), Google y Meta/Facebook (Digital Marketing). Trilingüe (Español, Inglés C1, Francés B1). Con más de 28 
-
-desarrollos tecnológicos escalables y liderazgo directo como representante en el país de las casas certificadoras 
-
-globales más importantes ("Big Five": ETS para TOEFL/GRE, Cambridge, Pearson, iTEP y Oxford GEP).</p>
+        <p>Ex-Ejecutivo de Medios Internacionales (FOX / NatGeo). Contador Público (Politécnico Grancolombiano). Certificaciones de élite: Harvard (Desarrollo Arquitectura de Productos digitales - escalamiento de marcas digitales), Google y Meta/Facebook (Digital Marketing). Trilingüe (Español, Inglés C1, Francés B1). Con más de 28 desarrollos tecnológicos escalables y liderazgo directo como representante en el país de las casas certificadoras globales más importantes ("Big Five": ETS para TOEFL/GRE, Cambridge, Pearson, iTEP y Oxford GEP).</p>
         
         <div class="stats-grid">
             <div class="stat-card"><span>400+</span>Empresarios</div>
@@ -57,204 +52,95 @@ globales más importantes ("Big Five": ETS para TOEFL/GRE, Cambridge, Pearson, i
         </div>
 
         <p style="margin-top: 1.5rem; font-size: 0.95rem; color: #a1a1aa;">
-            <strong>Track Record Hollman Alvarez Conferencista:</strong> Track Record Institucional: Capacitación 
-
-masiva ejecutada en colaboración con SENA, Cámara de Comercio, Universidad Nacional Abierta y a Distancia (UNAD) - 
-
-Sede Nacional y Regionales (Bogotá, Duitama, Tunja, etc.)
-
-Universidad Pedagógica y Tecnológica de Colombia (UPTC) - 
-
-Tunja, Duitama, Sogamoso, Chiquinquirá
-
-Universidad Militar Nueva Granada (UMNG) - Bogotá y Cajicá
-
-Fundación 
-
-Universitaria del Área Andina (Areandina) - Bogotá y Valledupar
-
-Universidad Nacional de Colombia - Bogotá y sedes de 
-
-la región andina
-
-Universidad de los Andes - Bogotá
-
-Universidad Javeriana - entre otras. 
+            <strong>Track Record Hollman Alvarez Conferencista:</strong> Track Record Institucional: Capacitación masiva ejecutada en colaboración con SENA, Cámara de Comercio, Universidad Nacional Abierta y a Distancia (UNAD), Universidad Pedagógica y Tecnológica de Colombia (UPTC), Universidad Militar Nueva Granada (UMNG), Fundación Universitaria del Área Andina (Areandina), Universidad Nacional de Colombia, Universidad de los Andes, Universidad Javeriana - entre otras.
         </p>
     </section>
-<section id="detalles-logistica" style="margin: 2rem auto; padding: 2rem; max-width: 800px; border-top: 1px solid 
 
-#333; text-align: center;">
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; color: 
-
-#e2e8f0;">
-        
-        <div style="padding: 1rem;">
-            <p style="color: #c5a059; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; margin-
-
-bottom: 0.5rem;">Duración</p>
-            <p style="font-size: 1rem;">3 a 4 horas académicas</p>
-            <p style="font-size: 0.85rem; color: #94a3b8;">(Ejecutable en 1 o 2 sesiones)</p>
+    <!-- Detalles Logística -->
+    <section id="detalles-logistica" style="margin: 2rem auto; padding: 2rem; max-width: 800px; border-top: 1px solid #333; text-align: center;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; color: #e2e8f0;">
+            <div style="padding: 1rem;">
+                <p style="color: #c5a059; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 0.5rem;">Duración</p>
+                <p style="font-size: 1rem;">3 a 4 horas académicas</p>
+                <p style="font-size: 0.85rem; color: #94a3b8;">(Ejecutable en 1 o 2 sesiones)</p>
+            </div>
+            <div style="padding: 1rem;">
+                <p style="color: #c5a059; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 0.5rem;">Modalidad</p>
+                <p style="font-size: 1rem;">Presencial / Híbrida</p>
+                <p style="font-size: 0.85rem; color: #94a3b8;">Adaptable a requerimientos institucionales</p>
+            </div>
+            <div style="padding: 1rem;">
+                <p style="color: #c5a059; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 0.5rem;">Inversión</p>
+                <p style="font-size: 1rem;">A convenir</p>
+                <p style="font-size: 0.85rem; color: #94a3b8;">Honorarios o esquema de pago - gratuita add honoren según alcance</p>
+            </div>
         </div>
-
-        <div style="padding: 1rem;">
-            <p style="color: #c5a059; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; margin-
-
-bottom: 0.5rem;">Modalidad</p>
-            <p style="font-size: 1rem;">Presencial / Híbrida</p>
-            <p style="font-size: 0.85rem; color: #94a3b8;">Adaptable a requerimientos institucionales</p>
+        <div style="margin-top: 2rem;">
+            <p style="color: #94a3b8; font-style: italic; font-size: 0.9rem;">
+                "Propuesta de conferencia o capacitación dirigida a dos nichos de acuerdo a los conocimientos de los mismos dirigida a empresarios del sector turismo y otros que consideren - (Puede ser dirigida a cualquier tipo de empresario abierta a discusión técnica y financiera para asegurar la máxima alineación con los objetivos institucionales de su entidad."
+            </p>
         </div>
+    </section>
 
-        <div style="padding: 1rem;">
-            <p style="color: #c5a059; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; margin-
-
-bottom: 0.5rem;">Inversión</p>
-            <p style="font-size: 1rem;">A convenir</p>
-            <p style="font-size: 0.85rem; color: #94a3b8;">Honorarios o esquema de pago - gratuita add honoren 
-
-según alcance</p>
-        </div>
-        
+    <!-- Selector -->
+    <div class="selector">
+        <button class="active" onclick="show('dummies')">
+            <span class="btn-title">Nivel Principiantes</span>
+            <span class="btn-subtitle">Estudiantes, empresarios pequeños y medianos: Strategic Foundation</span>
+        </button>
+        <button onclick="show('experts')">
+            <span class="btn-title">Nivel Experts</span>
+            <span class="btn-subtitle">Conocimientos avanzados en marketing digital: Advanced Technical Orchestration</span>
+        </button>
     </div>
-    
-    <div style="margin-top: 2rem;">
-        <p style="color: #94a3b8; font-style: italic; font-size: 0.9rem;">
-            "Propuesta de conferencia o capacitación dirigida a dos nichos de acuerdo a los conocimientos de los 
 
-mismos dirigida a empresarios del sector turismo y otros que consideren - ( Puede ser dirigida a cualquier tipo de 
-
-empresario abierta a discusión técnica y financiera para asegurar la máxima alineación con los objetivos 
-
-institucionales de su entidad."
-        </p>
-    </div>
-</section>
-
-    <style>
-    .selector { 
-        display: flex; 
-        gap: 1.5rem; 
-        margin-bottom: 2rem; 
-        justify-content: center; 
-    }
-    .selector button { 
-        flex: 1; 
-        max-width: 450px; 
-        display: flex; 
-        flex-direction: column; 
-        align-items: center; 
-        text-align: center; 
-        padding: 1.5rem; 
-        line-height: 1.4;
-        border: 1px solid #c5a059;
-        background: transparent;
-        color: #e2e8f0;
-        cursor: pointer;
-        transition: 0.3s;
-    }
-    .selector button:hover { background: rgba(197, 160, 89, 0.1); }
-    .selector button.active { background: #c5a059; color: #000; font-weight: bold; }
-    .btn-title { font-size: 1.1rem; margin-bottom: 0.5rem; display: block; }
-    .btn-subtitle { font-size: 0.85rem; opacity: 0.8; display: block; }
-</style>
-
-<div class="selector">
-    <button class="active" onclick="show('dummies')">
-        <span class="btn-title">Nivel Principiantes</span>
-        <span class="btn-subtitle">Estudiantes, empresarios pequeños y medianos: Strategic Foundation</span>
-    </button>
-    
-    <button onclick="show('experts')">
-        <span class="btn-title">Nivel Experts</span>
-        <span class="btn-subtitle">Conocimientos avanzados en marketing digital: Advanced Technical 
-
-Orchestration</span>
-    </button>
-</div>
-
+    <!-- Contenido Principiantes -->
     <div id="dummies" class="content active">
         <div class="grid-tech">
             <div class="card">
                 <h3>Branding & Marketing Digital (Fundamentos)</h3>
                 <ul>
-                    <li><strong>Brand Identity</strong> (Identidad de Marca): Psicología del color y 
-
-posicionamiento en el mercado.</li>
-                    <li><strong>Conversion Copywriting</strong> (Redacción persuasiva): Copy que transforma leads 
-
-en clientes.</li>
-                    <li><strong>Funnel Stages</strong> (Etapas del Embudo): Del awareness (consciencia de marca) a 
-
-la conversión final.</li>
-                    <li><strong>Mailing Automation</strong> (Automatización de correos): Estrategias de retención y 
-
-nutrición de prospectos.</li>
-li><strong>Diseño de paginas Web con IA </strong> (Automatización de correos): Creación de sitios Web usando IA 
-
-ANTROPIC - GEMINIIA - creación de botones de CTA Call 2 Action -.</li>
-i><strong>Conceptos de diseño - vocacidad - tipografía - tendencias - reels - You - Tube </strong> (Automatización 
-
-de correos): Creación de sitios Web usando IA ANTROPIC - GEMINIIA - creación de botones de CTA Call 2 Action 
-
--.</li>
+                    <li><strong>Brand Identity:</strong> Psicología del color y posicionamiento en el mercado.</li>
+                    <li><strong>Conversion Copywriting:</strong> Copy que transforma leads en clientes.</li>
+                    <li><strong>Funnel Stages:</strong> Del awareness a la conversión final.</li>
+                    <li><strong>Mailing Automation:</strong> Estrategias de retención y nutrición de prospectos.</li>
+                    <li><strong>Diseño de sitios Web con IA:</strong> Creación usando ANTROPIC, GEMINI, creación de botones de CTA (Call to Action).</li>
+                    <li><strong>Conceptos de diseño:</strong> Vocacidad, tipografía, tendencias, reels para YouTube.</li>
                 </ul>
             </div>
             <div class="card">
                 <h3>Finanzas Digitales para Empresarios</h3>
                 <ul>
-                    <li><strong>ROI & ROAS Analysis</strong>: Retorno de Inversión y Retorno en Inversión 
-
-Publicitaria.</li>
-                    <li><strong>CAC Optimization</strong>: Reducción del Costo de Adquisición de Clientes.</li>
-                    <li><strong>Growth Metrics</strong> (Métricas de Crecimiento): KPI’s fundamentales para 
-
-escalabilidad comercial.</li>
+                    <li><strong>ROI & ROAS Analysis:</strong> Retorno de Inversión y Retorno en Inversión Publicitaria.</li>
+                    <li><strong>CAC Optimization:</strong> Reducción del Costo de Adquisición de Clientes.</li>
+                    <li><strong>Growth Metrics:</strong> KPI’s fundamentales para escalabilidad comercial.</li>
                     <li>Gestión y optimización de presupuestos de pauta digital orientados a resultados.</li>
                 </ul>
             </div>
         </div>
     </div>
 
+    <!-- Contenido Expertos -->
     <div id="experts" class="content">
         <div class="grid-tech">
             <div class="card">
                 <h3>Technical Ecosystems & AI Orchestration</h3>
                 <ul>
-                    <li><strong>Prompt Engineering</strong> (Ingeniería de Prompts): Optimización de modelos LLM 
-
-(GPT-4, Claude).</li>
-                    <li><strong>Full-Stack Development</strong>: Vanilla JS, HTML5, CSS3, y gestión manual de 
-
-servidores (cPanel/Linux).</li>
-                    <li><strong>Database Architecture</strong> (Arquitectura de Base de Datos): Implementación con 
-
-Supabase y PostgreSQL.</li>
-                    <li><strong>DevOps & Deployment</strong>: Control de versiones mediante GitHub y gestión de 
-
-entornos seguros.</li>
+                    <li><strong>Prompt Engineering:</strong> Optimización de modelos LLM (GPT-4, Claude).</li>
+                    <li><strong>Full-Stack Development:</strong> Vanilla JS, HTML5, CSS3, y gestión manual de servidores (cPanel/Linux).</li>
+                    <li><strong>Database Architecture:</strong> Implementación con Supabase y PostgreSQL.</li>
+                    <li><strong>DevOps & Deployment:</strong> Control de versiones mediante GitHub y gestión de entornos seguros.</li>
                 </ul>
             </div>
             <div class="card">
                 <h3>Advanced Scaling & Infrastructure</h3>
                 <ul>
-                    <li><strong>Meta & ByteDance API Integration</strong>: Sincronización avanzada de datos entre 
-
-ecosistemas publicitarios.</li>
-<li><strong> Creación de agentes de Ventas IA </strong>: cómo crear agentes de IA para integrarlos a los sitios web 
-
-de las empresas.</li>
-                    <li><strong>LMS Orchestration</strong>: Optimización profunda de entornos Moodle y arquitectura 
-
-educativa robusta.</li>
-<li><strong>Ecosistema Google - META - ByteDance</strong>: Integración de las herramientas de Google Analitics - 
-
-Google console - Microsoft Amplify . Meta para desarrolladores </li>
-                    <li><strong>Financial Engineering</strong>: Auditoría y modelado de datos para M&A (Fusiones y 
-
-Adquisiciones).</li>
-                    <li><strong>Scalability Logic</strong> (Lógica de Escalabilidad): Metodologías ágiles 
-
-(Scrum/Kanban) para +28 desarrollos.</li>
+                    <li><strong>Meta & ByteDance API Integration:</strong> Sincronización avanzada de datos entre ecosistemas publicitarios.</li>
+                    <li><strong>Creación de agentes de Ventas IA:</strong> Cómo crear agentes de IA para integrarlos a los sitios web de las empresas.</li>
+                    <li><strong>LMS Orchestration:</strong> Optimización profunda de entornos Moodle y arquitectura educativa robusta.</li>
+                    <li><strong>Ecosistema Google/META/ByteDance:</strong> Integración de herramientas de Google Analytics, Console, Microsoft Amplify, Meta for Developers.</li>
+                    <li><strong>Financial Engineering:</strong> Auditoría y modelado de datos para M&A.</li>
+                    <li><strong>Scalability Logic:</strong> Metodologías ágiles (Scrum/Kanban) para +28 desarrollos.</li>
                 </ul>
             </div>
         </div>
@@ -264,68 +150,24 @@ Adquisiciones).</li>
 <script>
     function show(id) {
         document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
-        document.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.selector button').forEach(b => b.classList.remove('active'));
         document.getElementById(id).classList.add('active');
         event.currentTarget.classList.add('active');
     }
 </script>
+
 <section id="redes-sociales" style="margin: 3rem auto; padding: 2rem; max-width: 800px; text-align: center;">
-    <h3 style="color: #c5a059; margin-bottom: 1.5rem; font-size: 1.2rem; text-transform: uppercase; letter-spacing: 
-
-2px;">Conexión Estratégica & Contacto</h3>
-    
+    <h3 style="color: #c5a059; margin-bottom: 1.5rem; font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px;">Conexión Estratégica & Contacto</h3>
     <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem;">
-        
-        <a href="https://wa.me/573144365569" target="_blank" style="color: #cbd5e1; text-decoration: none; font-
-
-size: 0.95rem; transition: 0.3s; padding: 0.5rem 1rem; border: 1px solid #25D366; border-radius: 6px;">
-            WhatsApp: 314 436 5569
-        </a>
-
-        <a href="https://www.linkedin.com/" target="_blank" style="color: #cbd5e1; text-decoration: none; font-
-
-size: 0.95rem; transition: 0.3s; padding: 0.5rem 1rem; border: 1px solid #0077b5; border-radius: 6px;">
-            LinkedIn
-        </a>
-        
-        <a href="https://www.facebook.com/profile.php?id=100013260212952" target="_blank" style="color: #cbd5e1; 
-
-text-decoration: none; font-size: 0.95rem; transition: 0.3s; padding: 0.5rem 1rem; border: 1px solid #333; border-
-
-radius: 6px;">
-            Facebook
-        </a>
-        
-        <a href="https://www.instagram.com/confesionescampusuniversi/" target="_blank" style="color: #cbd5e1; 
-
-text-decoration: none; font-size: 0.95rem; transition: 0.3s; padding: 0.5rem 1rem; border: 1px solid #333; border-
-
-radius: 6px;">
-            Instagram
-        </a>
-        
-        <a href="https://www.tiktok.com/@aprendegratismarty?lang=es" target="_blank" style="color: #cbd5e1; text-
-
-decoration: none; font-size: 0.95rem; transition: 0.3s; padding: 0.5rem 1rem; border: 1px solid #333; border-
-
-radius: 6px;">
-            TikTok
-        </a>
-        
-        <a href="https://www.youtube.com/channel/UCvfCiF08p5G48Z5WTNOzeyQ" target="_blank" style="color: #cbd5e1; 
-
-text-decoration: none; font-size: 0.95rem; transition: 0.3s; padding: 0.5rem 1rem; border: 1px solid #333; border-
-
-radius: 6px;">
-            YouTube
-        </a>
-        
+        <a href="https://wa.me/573144365569" target="_blank" style="color: #cbd5e1; text-decoration: none; font-size: 0.95rem; padding: 0.5rem 1rem; border: 1px solid #25D366; border-radius: 6px;">WhatsApp: 314 436 5569</a>
+        <a href="https://www.linkedin.com/" target="_blank" style="color: #cbd5e1; text-decoration: none; font-size: 0.95rem; padding: 0.5rem 1rem; border: 1px solid #0077b5; border-radius: 6px;">LinkedIn</a>
+        <a href="https://www.facebook.com/profile.php?id=100013260212952" target="_blank" style="color: #cbd5e1; text-decoration: none; font-size: 0.95rem; padding: 0.5rem 1rem; border: 1px solid #333; border-radius: 6px;">Facebook</a>
+        <a href="https://www.instagram.com/confesionescampusuniversi/" target="_blank" style="color: #cbd5e1; text-decoration: none; font-size: 0.95rem; padding: 0.5rem 1rem; border: 1px solid #333; border-radius: 6px;">Instagram</a>
+        <a href="https://www.tiktok.com/@aprendegratismarty?lang=es" target="_blank" style="color: #cbd5e1; text-decoration: none; font-size: 0.95rem; padding: 0.5rem 1rem; border: 1px solid #333; border-radius: 6px;">TikTok</a>
+        <a href="https://www.youtube.com/channel/UCvfCiF08p5G48Z5WTNOzeyQ" target="_blank" style="color: #cbd5e1; text-decoration: none; font-size: 0.95rem; padding: 0.5rem 1rem; border: 1px solid #333; border-radius: 6px;">YouTube</a>
     </div>
-    
     <p style="color: #64748b; font-size: 0.85rem; margin-top: 1rem;">
-        Plataforma oficial: <a href="http://www.campuslatinoamerica.edu.co" style="color: #c5a059; text-decoration: 
-
-none;">www.campuslatinoamerica.edu.co</a>
+        Plataforma oficial: <a href="http://www.campuslatinoamerica.edu.co" style="color: #c5a059; text-decoration: none;">www.campuslatinoamerica.edu.co</a>
     </p>
 </section>
 </body>
